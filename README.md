@@ -26,8 +26,8 @@ Multiple models (Logistic Regression, Random Forest, XGBoost) were evaluated in 
 | Metric (on Test Set) | Value |
 | :--- | :--- |
 | **Model Type** | Tuned Random Forest Classifier |
-| **Area Under ROC Curve (AUC)** | [INSERT FINAL AUC SCORE HERE - e.g., 0.8542] |
-| **F1-Score** | [INSERT FINAL F1-SCORE HERE - e.g., 0.6870] |
+| **Area Under ROC Curve (AUC)** | 0.8451 |
+| **F1-Score** | 0.6268 |
 
 ---
 
