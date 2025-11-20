@@ -1,0 +1,10 @@
+# Data Processing and Modeling Libraries
+pandas
+numpy
+scikit-learn==1.6.1 
+# joblib must be on its own line
+joblib
+
+# Web Service and Deployment Libraries
+flask
+gunicorn
